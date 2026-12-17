@@ -1,0 +1,14 @@
+{
+  "name": "monograph",
+  "version": "1.0.0",
+  "description": "Save ideas, write drafts in your own voice and plan your LinkedIn calendar from your AI assistant, using Monograph.",
+  "author": {
+    "name": "Monograph",
+    "email": "support@usemonograph.com"
+  },
+  "homepage": "https://usemonograph.com/mcp-guide",
+  "repository": "https://github.com/readylog-ltd/monograph-agent-plugin",
+  "license": "MIT",
+  "keywords": ["linkedin", "writing", "drafts", "scheduling", "analytics", "content", "monograph"],
+  "logo": "assets/logo.png"
+}
